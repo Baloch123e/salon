@@ -1,0 +1,6 @@
+{
+  "name": "Karachi Salon",
+  "description": "Premium luxury beauty, bridal, and skincare salon experience in Karachi, Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
